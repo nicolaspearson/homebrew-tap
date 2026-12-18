@@ -1,27 +1,27 @@
 class Ele < Formula
   desc "Cross-session memory for Claude Code"
   homepage "https://github.com/nicolaspearson/claude-ephant"
-  version "1.7.0"
+  version "1.8.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.7.0/ele_darwin_arm64.tar.gz"
-      sha256 "3933bef45725bde1b456cc5d8c348580ff10147cd50bd7e1043ba5da059c852f"
+      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.8.0/ele_darwin_arm64.tar.gz"
+      sha256 "41893fb2118b3d72b5e14b768a5cb956ee7be2d0e556980fc38ee66df9af3347"
     end
     on_intel do
-      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.7.0/ele_darwin_amd64.tar.gz"
-      sha256 "a1d19a0b6a6a23b0d8442c22346d1756c49319715c3f6a2625a306f8c35e0072"
+      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.8.0/ele_darwin_amd64.tar.gz"
+      sha256 "b41134145b6ef3e73caf8a25c7698e90655820ac5765752c3080a37315ba2e2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.7.0/ele_linux_arm64.tar.gz"
-      sha256 "6d61c929387d4f6c9e23faad97ab336aef22e323b897aacbdcf7a1cd2718cd25"
+      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.8.0/ele_linux_arm64.tar.gz"
+      sha256 "a67534e0c46a4d0cf8cc071d3adbea812704d51d315c58a517bf961a3a6b99d3"
     end
     on_intel do
-      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.7.0/ele_linux_amd64.tar.gz"
-      sha256 "b1d297a66e00b200dafbcf4c3307dc05327a1cec6ed4fda0c62d940ea321b2bc"
+      url "https://github.com/nicolaspearson/claude-ephant/releases/download/v1.8.0/ele_linux_amd64.tar.gz"
+      sha256 "2bf88feb47a0c1caaa1ed40f46c9324f35c8bc918aea7e5d7d2112a43f91374e"
     end
   end
 
